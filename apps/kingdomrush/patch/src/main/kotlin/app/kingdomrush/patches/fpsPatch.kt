@@ -21,7 +21,7 @@ val kingdomRushFpsPatch =
         compatibleWith("com.ironhidegames.android.kingdomrushorigins")
         compatibleWith("com.ironhidegames.android.kingdomrush.alliance")
         compatibleWith("com.ironhidegames.android.kingdomrush6.genesis")
-        dependsOn(ExternalPatch("reseam-patches", "app.reseam.patches.universal.removePairip"))
+        dependsOn(ExternalPatch("identity-crisis", "top.madkarma.patches.universal.pairip.removePairip"))
 
         execute {
             val fps = options[targetFps]
